@@ -1,5 +1,9 @@
 # Análise de Vendas — empresa de soluções digitais
 
+## Ver o painel interativo
+
+**[Abrir o painel interativo de vendas](https://xicohigor.github.io/analise-vendas-python/painel.html)**
+
 Análise completa das vendas de uma empresa de soluções digitais (planos por assinatura, serviços e produtos físicos), feita com Python (pandas). A base cobre **01/07/2026 a 08/12/2026**, com **485 pedidos** de **110 clientes** — e o achado central é que quase metade do dinheiro se perdia antes de entrar.
 
 > **Privacidade:** a base é de um cliente real. O nome da empresa foi removido a pedido do cliente e os clientes aparecem apenas como códigos anônimos (CLI_xxx). A base completa **não** está neste repositório — só os agregados e uma amostra anonimizada de 40 linhas para testar o código. Ver [`dados/README.md`](dados/README.md).
