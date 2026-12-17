@@ -1,0 +1,41 @@
+﻿id_pedido;data_venda;cliente_id;produto;categoria;canal_venda;quantidade;valor_bruto;desconto;valor_liquido;status
+PED-0007;04/12/2026 04:38;CLI_007;Plano Mensal Pro;Assinatura;WhatsApp;1;149.9;0.0;149.9;Cancelado
+PED-0022;12/09/2026 03:16;CLI_017;Add-on Relatórios;;Indicação;1;49.9;2.5;47.4;Pago
+PED-0034;13/10/2026 15:10;CLI_005;Consultoria Express;Servicos;site;1;350.0;0.0;350.0;Pago
+PED-0019;16/08/2026 14:18;CLI_015;Add-on Relatórios;Assinatura;WhatsApp;1;49.9;0.0;49.9;Pago
+PED-0001;16/08/2026 19:57;CLI_026;Add-on Relatórios;Assinatura;Instagram;1;49.9;4.99;44.91;pago
+PED-0017;17/07/2026 07:56;CLI_010;Add-on Relatórios;Assinatura;Instagram;1;49.9;4.99;44.91;Estornado
+PED-0027;17/08/2026 20:39;CLI_014;Kit Onboarding;;site;1;89.9;4.5;85.4;pago
+PED-0016;18/09/2026 00:19;CLI_023;Consultoria Express;Servicos;Instagram;2;700.0;0.0;700.0;Cancelado
+PED-0030;19/11/2026 15:16;CLI_012;Add-on Relatórios;Assinatura;Indicação;2;99.8;0.0;99.8;Pendente
+PED-0003;2026-07-06 01:01;CLI_015;Add-on Relatórios;;Instagram;1;49.9;2.5;47.4;Cancelado
+PED-0020;2026-07-07 15:38;CLI_024;Treinamento Equipe;Serviço;Instagram;1;890.0;0.0;890.0;Pago
+PED-0024;2026-07-16 20:38;CLI_011;Add-on Relatórios;;Site;2;99.8;4.99;94.81;Pendente
+PED-0012;2026-07-19 14:07;CLI_006;Consultoria Express;Serviço;site;1;350.0;0.0;350.0;Cancelado
+PED-0025;2026-07-28 20:43;CLI_005;Consultoria Express;Serviço;Indicação;1;350.0;17.5;332.5;Pago
+PED-0032;2026-07-29 15:54;CLI_002;Treinamento Equipe;Serviço;site;1;890.0;44.5;845.5;Estornado
+PED-0026;2026-08-23 23:14;CLI_005;Plano Mensal Pro;Assinatura;Site;1;149.9;74.95;74.95;Cancelado
+PED-0021;2026-09-05 15:23;CLI_018;Plano Anual Pro;Assinatura;Indicação;1;1499.0;749.5;749.5;pago
+PED-0035;2026-09-06 07:17;CLI_004;Plano Mensal Pro;assinatura;site;2;299.8;104.93;194.87;Estornado
+PED-0028;2026-09-17 19:52;CLI_016;Treinamento Equipe;Serviço;Indicação;2;1780.0;0.0;1780.0;Pago
+PED-0037;2026-10-09 00:40;CLI_014;Plano Mensal Pro;Assinatura;Instagram;1;149.9;0.0;149.9;Cancelado
+PED-0029;2026-10-10 03:04;CLI_013;Kit Onboarding;;Site;1;89.9;31.46;58.44;Estornado
+PED-0013;2026-10-24 23:20;CLI_022;Plano Mensal Pro;Assinatura;Site;2;299.8;44.97;254.83;Pendente
+PED-0013;2026-10-24 23:20;CLI_022;Plano Mensal Pro;Assinatura;Site;2;299.8;44.97;254.83;Pendente
+PED-0038;2026-10-28 05:24;CLI_021;Plano Anual Pro;Assinatura;Instagram;3;4497.0;1573.95;2923.05;Pago
+PED-0039;2026-10-31 18:14;CLI_025;Consultoria Express;Servicos;Instagram;1;350.0;17.5;332.5;Estornado
+PED-0005;2026-11-01 21:50;CLI_009;Kit Onboarding;Produto Físico;Instagram;1;89.9;31.46;58.44;Pago
+PED-0014;2026-11-13 04:03;CLI_019;Kit Onboarding;Produto Físico;Site;1;89.9;4.5;85.4;Cancelado
+PED-0011;2026-11-14 09:13;CLI_010;Add-on Relatórios;Assinatura;site;1;49.9;4.99;44.91;pago
+PED-0023;2026-11-16 03:33;CLI_002;Kit Onboarding;Produto Físico;Instagram;3;269.7;0.0;269.7;Cancelado
+PED-0006;2026-11-17 10:45;CLI_014;Add-on Relatórios;;Site;1;49.9;0.0;49.9;Pago
+PED-0008;2026-12-01 15:28;CLI_008;Treinamento Equipe;Serviço;Site;5;4450.0;445.0;4005.0;Pago
+PED-0010;2026-12-03 00:30;CLI_007;Plano Mensal Pro;assinatura;site;3;449.7;22.48;427.22;Pago
+PED-0036;2026-12-07 07:07;CLI_012;Treinamento Equipe;Serviço;WhatsApp;1;890.0;0.0;890.0;Pago
+PED-0004;2026-12-08 01:49;CLI_020;Plano Anual Pro;Assinatura;WhatsApp;1;1499.0;0.0;1499.0;Cancelado
+PED-0015;2026/11/04;CLI_019;Add-on Relatórios;;Site;3;149.7;14.97;134.73;Cancelado
+PED-0002;2026/11/12;CLI_019;Kit Onboarding;Produto Físico;Instagram;1;89.9;8.99;80.91;Cancelado
+PED-0018;2026/11/25;CLI_010;Kit Onboarding;;WhatsApp;1;89.9;13.49;76.41;Pago
+PED-0033;2026/11/30;CLI_001;Add-on Relatórios;Assinatura;site;2;99.8;4.99;94.81;Pago
+PED-0009;25/07/2026 12:26;CLI_008;Add-on Relatórios;;WhatsApp;1;49.9;4.99;44.91;Cancelado
+PED-0031;28/08/2026 06:44;CLI_003;Consultoria Express;Serviço;Instagram;1;350.0;17.5;332.5;pago

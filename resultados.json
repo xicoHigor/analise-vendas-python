@@ -1,0 +1,725 @@
+{
+  "periodo": {
+    "inicio": "2026-07-01 00:00:00",
+    "fim": "2026-12-08 19:14:00",
+    "linhas": 485,
+    "clientes_unicos": 110
+  },
+  "status": {
+    "Pago": 230,
+    "Cancelado": 145,
+    "Estornado": 62,
+    "Pendente": 48
+  },
+  "status_pct": {
+    "Pago": 47.4,
+    "Cancelado": 29.9,
+    "Estornado": 12.8,
+    "Pendente": 9.9
+  },
+  "taxa_cancelamento_pct": 29.9,
+  "taxa_estorno_pct": 12.8,
+  "taxa_perda_cancel_estorno_pct": 42.7,
+  "faturamento_pago_total": 129616.95,
+  "faturamento_bruto_pago": 145176.6,
+  "desconto_total_pago": 15559.65,
+  "ticket_medio_pago": 563.55,
+  "ticket_mediano_pago": 242.73,
+  "n_pedidos_pagos": 230,
+  "valor_liquido_pago": 129616.95,
+  "n_pago": 230,
+  "valor_liquido_pendente": 18152.84,
+  "n_pendente": 48,
+  "valor_liquido_cancelado": 72104.45,
+  "n_cancelado": 145,
+  "valor_liquido_estornado": 48300.0,
+  "n_estornado": 62,
+  "por_mes_pago": [
+    {
+      "mes": "2026-07",
+      "pedidos": 42,
+      "faturamento": 19384.71,
+      "bruto": 20483.3,
+      "desconto": 1098.59,
+      "ticket_medio": 461.54,
+      "pct_desconto": 5.4
+    },
+    {
+      "mes": "2026-08",
+      "pedidos": 38,
+      "faturamento": 12871.75,
+      "bruto": 13784.7,
+      "desconto": 912.95,
+      "ticket_medio": 338.73,
+      "pct_desconto": 6.6
+    },
+    {
+      "mes": "2026-09",
+      "pedidos": 44,
+      "faturamento": 23039.29,
+      "bruto": 24850.1,
+      "desconto": 1810.81,
+      "ticket_medio": 523.62,
+      "pct_desconto": 7.3
+    },
+    {
+      "mes": "2026-10",
+      "pedidos": 49,
+      "faturamento": 28712.4,
+      "bruto": 32784.3,
+      "desconto": 4071.9,
+      "ticket_medio": 585.97,
+      "pct_desconto": 12.4
+    },
+    {
+      "mes": "2026-11",
+      "pedidos": 45,
+      "faturamento": 33662.88,
+      "bruto": 37880.2,
+      "desconto": 4217.32,
+      "ticket_medio": 748.06,
+      "pct_desconto": 11.1
+    },
+    {
+      "mes": "2026-12",
+      "pedidos": 12,
+      "faturamento": 11945.92,
+      "bruto": 15394.0,
+      "desconto": 3448.08,
+      "ticket_medio": 995.49,
+      "pct_desconto": 22.4
+    }
+  ],
+  "por_mes_todos": [
+    {
+      "mes": "2026-07",
+      "pedidos": 95,
+      "cancelados": 30,
+      "estornados": 14,
+      "taxa_perda_pct": 46.3
+    },
+    {
+      "mes": "2026-08",
+      "pedidos": 86,
+      "cancelados": 25,
+      "estornados": 7,
+      "taxa_perda_pct": 37.2
+    },
+    {
+      "mes": "2026-09",
+      "pedidos": 99,
+      "cancelados": 36,
+      "estornados": 13,
+      "taxa_perda_pct": 49.5
+    },
+    {
+      "mes": "2026-10",
+      "pedidos": 91,
+      "cancelados": 22,
+      "estornados": 14,
+      "taxa_perda_pct": 39.6
+    },
+    {
+      "mes": "2026-11",
+      "pedidos": 92,
+      "cancelados": 26,
+      "estornados": 12,
+      "taxa_perda_pct": 41.3
+    },
+    {
+      "mes": "2026-12",
+      "pedidos": 22,
+      "cancelados": 6,
+      "estornados": 2,
+      "taxa_perda_pct": 36.4
+    }
+  ],
+  "por_produto_pago": [
+    {
+      "produto": "Plano Anual Pro",
+      "pedidos": 19,
+      "faturamento": 50741.15,
+      "bruto": 61459.0,
+      "desconto": 10717.85,
+      "ticket_medio": 2670.59,
+      "pct_desconto": 17.4,
+      "share_receita_pct": 39.1
+    },
+    {
+      "produto": "Treinamento Equipe",
+      "pedidos": 22,
+      "faturamento": 32752.0,
+      "bruto": 33820.0,
+      "desconto": 1068.0,
+      "ticket_medio": 1488.73,
+      "pct_desconto": 3.2,
+      "share_receita_pct": 25.3
+    },
+    {
+      "produto": "Consultoria Express",
+      "pedidos": 55,
+      "faturamento": 26950.0,
+      "bruto": 28700.0,
+      "desconto": 1750.0,
+      "ticket_medio": 490.0,
+      "pct_desconto": 6.1,
+      "share_receita_pct": 20.8
+    },
+    {
+      "produto": "Plano Mensal Pro",
+      "pedidos": 43,
+      "faturamento": 9616.09,
+      "bruto": 10642.9,
+      "desconto": 1026.81,
+      "ticket_medio": 223.63,
+      "pct_desconto": 9.6,
+      "share_receita_pct": 7.4
+    },
+    {
+      "produto": "Kit Onboarding",
+      "pedidos": 41,
+      "faturamento": 6009.8,
+      "bruto": 6562.7,
+      "desconto": 552.9,
+      "ticket_medio": 146.58,
+      "pct_desconto": 8.4,
+      "share_receita_pct": 4.6
+    },
+    {
+      "produto": "Add-on Relatórios",
+      "pedidos": 50,
+      "faturamento": 3547.91,
+      "bruto": 3992.0,
+      "desconto": 444.09,
+      "ticket_medio": 70.96,
+      "pct_desconto": 11.1,
+      "share_receita_pct": 2.7
+    }
+  ],
+  "desconto_por_produto_todos": [
+    {
+      "produto": "Plano Anual Pro",
+      "pedidos": 46,
+      "bruto": 133411.0,
+      "desconto": 14390.4,
+      "pct_desconto_medio": 8.7,
+      "pct_desconto_total": 10.8
+    },
+    {
+      "produto": "Plano Mensal Pro",
+      "pedidos": 94,
+      "bruto": 23534.3,
+      "desconto": 2248.48,
+      "pct_desconto_medio": 10.16,
+      "pct_desconto_total": 9.6
+    },
+    {
+      "produto": "Add-on Relatórios",
+      "pedidos": 105,
+      "bruto": 9181.6,
+      "desconto": 778.47,
+      "pct_desconto_medio": 7.81,
+      "pct_desconto_total": 8.5
+    },
+    {
+      "produto": "Kit Onboarding",
+      "pedidos": 98,
+      "bruto": 14473.9,
+      "desconto": 1182.21,
+      "pct_desconto_medio": 8.67,
+      "pct_desconto_total": 8.2
+    },
+    {
+      "produto": "Consultoria Express",
+      "pedidos": 98,
+      "bruto": 51100.0,
+      "desconto": 3622.5,
+      "pct_desconto_medio": 7.6,
+      "pct_desconto_total": 7.1
+    },
+    {
+      "produto": "Treinamento Equipe",
+      "pedidos": 44,
+      "bruto": 63190.0,
+      "desconto": 4494.5,
+      "pct_desconto_medio": 6.93,
+      "pct_desconto_total": 7.1
+    }
+  ],
+  "por_categoria_pago": [
+    {
+      "categoria": "Assinatura",
+      "pedidos": 112,
+      "faturamento": 63905.15,
+      "bruto": 76093.9,
+      "desconto": 12188.75,
+      "ticket_medio": 570.58,
+      "pct_desconto": 16.0,
+      "share_receita_pct": 49.3
+    },
+    {
+      "categoria": "Serviço",
+      "pedidos": 77,
+      "faturamento": 59702.0,
+      "bruto": 62520.0,
+      "desconto": 2818.0,
+      "ticket_medio": 775.35,
+      "pct_desconto": 4.5,
+      "share_receita_pct": 46.1
+    },
+    {
+      "categoria": "Produto Físico",
+      "pedidos": 41,
+      "faturamento": 6009.8,
+      "bruto": 6562.7,
+      "desconto": 552.9,
+      "ticket_medio": 146.58,
+      "pct_desconto": 8.4,
+      "share_receita_pct": 4.6
+    }
+  ],
+  "por_canal_pago": [
+    {
+      "canal_venda": "Site",
+      "pedidos": 95,
+      "faturamento": 54017.34,
+      "ticket_medio": 568.6,
+      "share_receita_pct": 41.7
+    },
+    {
+      "canal_venda": "Instagram",
+      "pedidos": 45,
+      "faturamento": 30962.84,
+      "ticket_medio": 688.06,
+      "share_receita_pct": 23.9
+    },
+    {
+      "canal_venda": "Indicação",
+      "pedidos": 49,
+      "faturamento": 28922.04,
+      "ticket_medio": 590.25,
+      "share_receita_pct": 22.3
+    },
+    {
+      "canal_venda": "WhatsApp",
+      "pedidos": 41,
+      "faturamento": 15714.73,
+      "ticket_medio": 383.29,
+      "share_receita_pct": 12.1
+    }
+  ],
+  "perda_por_canal": [
+    {
+      "canal_venda": "Instagram",
+      "pedidos": 97,
+      "cancelados": 36,
+      "estornados": 9,
+      "taxa_perda_pct": 46.4
+    },
+    {
+      "canal_venda": "Site",
+      "pedidos": 210,
+      "cancelados": 63,
+      "estornados": 31,
+      "taxa_perda_pct": 44.8
+    },
+    {
+      "canal_venda": "WhatsApp",
+      "pedidos": 91,
+      "cancelados": 26,
+      "estornados": 12,
+      "taxa_perda_pct": 41.8
+    },
+    {
+      "canal_venda": "Indicação",
+      "pedidos": 87,
+      "cancelados": 20,
+      "estornados": 10,
+      "taxa_perda_pct": 34.5
+    }
+  ],
+  "clientes_unicos": 110,
+  "dist_pedidos_pagos_por_cliente": {
+    "0": 31,
+    "1": 33,
+    "2": 14,
+    "3": 7,
+    "4": 2,
+    "5": 10,
+    "6": 6,
+    "7": 4,
+    "8": 1,
+    "9": 2
+  },
+  "clientes_1_pedido_pago": 33,
+  "clientes_2mais_pedidos_pagos": 46,
+  "clientes_0_pedidos_pagos": 31,
+  "clientes_1_pedido_total": 39,
+  "clientes_2mais_total": 71,
+  "pct_clientes_recorrentes_pagos": 41.8,
+  "pct_receita_top10_clientes": 43.4,
+  "top10_clientes": [
+    {
+      "cliente": "CLI_035",
+      "gasto_pago": 8819.15,
+      "pedidos_pagos": 6
+    },
+    {
+      "cliente": "CLI_014",
+      "gasto_pago": 7217.93,
+      "pedidos_pagos": 6
+    },
+    {
+      "cliente": "CLI_009",
+      "gasto_pago": 7084.65,
+      "pedidos_pagos": 5
+    },
+    {
+      "cliente": "CLI_032",
+      "gasto_pago": 6707.77,
+      "pedidos_pagos": 9
+    },
+    {
+      "cliente": "CLI_024",
+      "gasto_pago": 4784.23,
+      "pedidos_pagos": 4
+    },
+    {
+      "cliente": "CLI_030",
+      "gasto_pago": 4766.55,
+      "pedidos_pagos": 6
+    },
+    {
+      "cliente": "CLI_113",
+      "gasto_pago": 4497.0,
+      "pedidos_pagos": 1
+    },
+    {
+      "cliente": "CLI_019",
+      "gasto_pago": 4472.22,
+      "pedidos_pagos": 5
+    },
+    {
+      "cliente": "CLI_015",
+      "gasto_pago": 4244.8,
+      "pedidos_pagos": 3
+    },
+    {
+      "cliente": "CLI_023",
+      "gasto_pago": 3638.05,
+      "pedidos_pagos": 8
+    }
+  ],
+  "recorrencia_por_categoria": {
+    "Assinatura": {
+      "clientes_com_pago": 59,
+      "clientes_2mais": 24,
+      "pct_recorrentes": 40.7
+    },
+    "Serviço": {
+      "clientes_com_pago": 45,
+      "clientes_2mais": 21,
+      "pct_recorrentes": 46.7
+    },
+    "Produto Físico": {
+      "clientes_com_pago": 32,
+      "clientes_2mais": 6,
+      "pct_recorrentes": 18.8
+    }
+  },
+  "intervalo_medio_dias_entre_compras_pagas": 26.1,
+  "n_intervalos_observados": 151,
+  "intervalo_medio_dias_assinatura": 34.8,
+  "perda_por_dia_semana": [
+    {
+      "dia_semana_pt": "segunda",
+      "total": 69,
+      "perdas": 35,
+      "taxa_perda_pct": 50.7
+    },
+    {
+      "dia_semana_pt": "terça",
+      "total": 73,
+      "perdas": 30,
+      "taxa_perda_pct": 41.1
+    },
+    {
+      "dia_semana_pt": "quarta",
+      "total": 73,
+      "perdas": 33,
+      "taxa_perda_pct": 45.2
+    },
+    {
+      "dia_semana_pt": "quinta",
+      "total": 67,
+      "perdas": 27,
+      "taxa_perda_pct": 40.3
+    },
+    {
+      "dia_semana_pt": "sexta",
+      "total": 58,
+      "perdas": 29,
+      "taxa_perda_pct": 50.0
+    },
+    {
+      "dia_semana_pt": "sábado",
+      "total": 71,
+      "perdas": 27,
+      "taxa_perda_pct": 38.0
+    },
+    {
+      "dia_semana_pt": "domingo",
+      "total": 74,
+      "perdas": 26,
+      "taxa_perda_pct": 35.1
+    }
+  ],
+  "perda_por_faixa_horario": [
+    {
+      "faixa_horario": "00h-05h",
+      "total": 219,
+      "perdas": 123,
+      "taxa_perda_pct": 56.2
+    },
+    {
+      "faixa_horario": "06h-11h",
+      "total": 99,
+      "perdas": 28,
+      "taxa_perda_pct": 28.3
+    },
+    {
+      "faixa_horario": "12h-17h",
+      "total": 74,
+      "perdas": 24,
+      "taxa_perda_pct": 32.4
+    },
+    {
+      "faixa_horario": "18h-23h",
+      "total": 93,
+      "perdas": 32,
+      "taxa_perda_pct": 34.4
+    }
+  ],
+  "perda_por_hora": [
+    {
+      "hora": 0,
+      "total": 130,
+      "perdas": 63,
+      "taxa_perda_pct": 48.5
+    },
+    {
+      "hora": 1,
+      "total": 22,
+      "perdas": 11,
+      "taxa_perda_pct": 50.0
+    },
+    {
+      "hora": 2,
+      "total": 20,
+      "perdas": 15,
+      "taxa_perda_pct": 75.0
+    },
+    {
+      "hora": 3,
+      "total": 11,
+      "perdas": 7,
+      "taxa_perda_pct": 63.6
+    },
+    {
+      "hora": 4,
+      "total": 17,
+      "perdas": 14,
+      "taxa_perda_pct": 82.4
+    },
+    {
+      "hora": 5,
+      "total": 19,
+      "perdas": 13,
+      "taxa_perda_pct": 68.4
+    },
+    {
+      "hora": 6,
+      "total": 14,
+      "perdas": 3,
+      "taxa_perda_pct": 21.4
+    },
+    {
+      "hora": 7,
+      "total": 14,
+      "perdas": 5,
+      "taxa_perda_pct": 35.7
+    },
+    {
+      "hora": 8,
+      "total": 19,
+      "perdas": 4,
+      "taxa_perda_pct": 21.1
+    },
+    {
+      "hora": 9,
+      "total": 16,
+      "perdas": 5,
+      "taxa_perda_pct": 31.2
+    },
+    {
+      "hora": 10,
+      "total": 17,
+      "perdas": 6,
+      "taxa_perda_pct": 35.3
+    },
+    {
+      "hora": 11,
+      "total": 19,
+      "perdas": 5,
+      "taxa_perda_pct": 26.3
+    },
+    {
+      "hora": 12,
+      "total": 16,
+      "perdas": 6,
+      "taxa_perda_pct": 37.5
+    },
+    {
+      "hora": 13,
+      "total": 7,
+      "perdas": 2,
+      "taxa_perda_pct": 28.6
+    },
+    {
+      "hora": 14,
+      "total": 15,
+      "perdas": 6,
+      "taxa_perda_pct": 40.0
+    },
+    {
+      "hora": 15,
+      "total": 14,
+      "perdas": 4,
+      "taxa_perda_pct": 28.6
+    },
+    {
+      "hora": 16,
+      "total": 11,
+      "perdas": 3,
+      "taxa_perda_pct": 27.3
+    },
+    {
+      "hora": 17,
+      "total": 11,
+      "perdas": 3,
+      "taxa_perda_pct": 27.3
+    },
+    {
+      "hora": 18,
+      "total": 16,
+      "perdas": 4,
+      "taxa_perda_pct": 25.0
+    },
+    {
+      "hora": 19,
+      "total": 20,
+      "perdas": 4,
+      "taxa_perda_pct": 20.0
+    },
+    {
+      "hora": 20,
+      "total": 17,
+      "perdas": 3,
+      "taxa_perda_pct": 17.6
+    },
+    {
+      "hora": 21,
+      "total": 14,
+      "perdas": 3,
+      "taxa_perda_pct": 21.4
+    },
+    {
+      "hora": 22,
+      "total": 16,
+      "perdas": 11,
+      "taxa_perda_pct": 68.8
+    },
+    {
+      "hora": 23,
+      "total": 10,
+      "perdas": 7,
+      "taxa_perda_pct": 70.0
+    }
+  ],
+  "perda_por_produto": [
+    {
+      "produto": "Plano Anual Pro",
+      "total": 46,
+      "cancelados": 14,
+      "estornados": 9,
+      "perdas": 23,
+      "taxa_perda_pct": 50.0
+    },
+    {
+      "produto": "Kit Onboarding",
+      "total": 98,
+      "cancelados": 33,
+      "estornados": 13,
+      "perdas": 46,
+      "taxa_perda_pct": 46.9
+    },
+    {
+      "produto": "Treinamento Equipe",
+      "total": 44,
+      "cancelados": 13,
+      "estornados": 7,
+      "perdas": 20,
+      "taxa_perda_pct": 45.5
+    },
+    {
+      "produto": "Plano Mensal Pro",
+      "total": 94,
+      "cancelados": 32,
+      "estornados": 8,
+      "perdas": 40,
+      "taxa_perda_pct": 42.6
+    },
+    {
+      "produto": "Add-on Relatórios",
+      "total": 105,
+      "cancelados": 27,
+      "estornados": 14,
+      "perdas": 41,
+      "taxa_perda_pct": 39.0
+    },
+    {
+      "produto": "Consultoria Express",
+      "total": 98,
+      "cancelados": 26,
+      "estornados": 11,
+      "perdas": 37,
+      "taxa_perda_pct": 37.8
+    }
+  ],
+  "pendente_total_liquido": 18152.84,
+  "pendente_por_mes": {
+    "2026-07": 2513.54,
+    "2026-08": 4701.2,
+    "2026-09": 1247.07,
+    "2026-10": 3515.86,
+    "2026-11": 6031.33,
+    "2026-12": 143.84
+  },
+  "pendente_por_produto": {
+    "Add-on Relatórios": 1574.32,
+    "Consultoria Express": 3272.5,
+    "Kit Onboarding": 1654.16,
+    "Plano Anual Pro": 7120.25,
+    "Plano Mensal Pro": 2840.61,
+    "Treinamento Equipe": 1691.0
+  },
+  "estornado_total_liquido": 48300.0,
+  "cancelado_total_liquido": 72104.45,
+  "desconto_total_todos": 26716.56,
+  "desconto_total_bruto_pct": 9.1,
+  "pedidos_com_desconto": 303,
+  "pct_pedidos_com_desconto": 62.5,
+  "desconto_max_pct": 50.0,
+  "pedidos_desconto_acima_20pct": 43,
+  "pedidos_desconto_acima_30pct": 43
+}

@@ -1,0 +1,17 @@
+{
+  "linhas_originais": 500,
+  "datas_formato_iso_com_hora": 285,
+  "datas_formato_br_com_hora": 96,
+  "datas_formato_iso_sem_hora": 119,
+  "datas_invalidas": 0,
+  "duplicatas_removidas": 15,
+  "duplicatas_identicas_em_todos_os_campos": true,
+  "linhas_apos_dedup": 485,
+  "categoria_corrigida_caixa_ou_erro": 80,
+  "categoria_preenchida_vazia": 88,
+  "canal_corrigido_caixa": 103,
+  "status_corrigido_caixa": 50,
+  "valor_liquido_recalculado": 20,
+  "valor_liquido_inconsistente_apos_limpeza": 0,
+  "linhas_base_limpa": 485
+}
